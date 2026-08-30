@@ -1,11 +1,13 @@
 {
   "expo": {
-    "name": "copaw-demo",
+    "name": "Copaw",
     "slug": "copaw-demo",
     "version": "1.0.0",
     "orientation": "portrait",
+    "scheme": "copaw",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#F6F8FC",
     "ios": {
       "supportsTablet": true
     },
